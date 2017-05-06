@@ -5,7 +5,8 @@ This block is a component for [[Rain Collector Controller|rain_collector_control
   
 Recipe:  
 ![rain_tank_recipe](http://terpo.org/waterworks/wiki/rain_tank_recipe.PNG)  
-#OreDictionary Recipe
+  
+# OreDictionary Recipe
 * plankWood
 * slabWood
 * stone
