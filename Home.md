@@ -10,5 +10,5 @@ A detailed list of blocks and items can be found in the Sidebar on the right.
 [![spotlight](https://img.youtube.com/vi/6ea2QGjXMdA/0.jpg)](https://www.youtube.com/watch?v=6ea2QGjXMdA)
 
 ###  Download
-Curseforge is the only place where you can find a trusted download, uploaded by myself!
+Curseforge is the only place where you can find a trusted download, uploaded by myself!  
 [Link to Curseforge](https://minecraft.curseforge.com/projects/waterworks)
