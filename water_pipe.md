@@ -5,5 +5,5 @@ The Water Pipe is a decorative block. It is a crafting component for the [[Rain 
 
 The [[Groundwater Pump|groundwater_pump]] needs this block to build a pipe to the Bedrock.  
   
-# Recipe:  
+### Recipe:  
 ![water_pipe_recipe](http://terpo.org/waterworks/wiki/water_pipe_recipe.PNG)
