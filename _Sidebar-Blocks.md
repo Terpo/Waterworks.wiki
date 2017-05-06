@@ -6,3 +6,6 @@
 [[Water Pipe|water_pipe]]  
   
 ### Items
+[[Pipe Wrench|pipe_wrench]]  
+[[Rain Rocket|rain_rocket]]  
+[[Anti Rain Rocket|anti_rain_rocket]]  
