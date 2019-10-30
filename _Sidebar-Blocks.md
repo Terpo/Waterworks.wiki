@@ -12,3 +12,6 @@
 
 ### Compatibility
 [[Forge Energy|forge_energy]]  
+[[JEI|jei_compatibility]]  
+[[The One Probe|top_compatibility]]  
+[[Waila|waila_compatibility]]  
